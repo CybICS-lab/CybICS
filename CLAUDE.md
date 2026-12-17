@@ -125,7 +125,7 @@ Nine workflows in `.github/workflows/` must stay green. Two are unusual:
   `training/requirements.txt` is intentionally unpinned.
 - **CybICS-mgmt client.** `software/landing/modules/cybics_mgmt.py` is a verbatim
   copy of `client/cybics_mgmt_client.py` from
-  [CybICS-mgmt](https://github.com/mniedermaier/CybICS-mgmt). Never edit it here;
+  [CybICS-mgmt](https://github.com/CybICS-lab/CybICS-mgmt). Never edit it here;
   change it there and copy it over. Its API contract is that repo's `docs/API.md`.
   `tests/test_cybics_mgmt.py` compares the two when a CybICS-mgmt checkout sits
   next to this one or `CYBICS_MGMT_REPO` points at one; it skips otherwise.

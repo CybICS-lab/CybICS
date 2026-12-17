@@ -278,7 +278,7 @@ FONT = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
 ACCENT = "#ff6b00"
 CAPTION_MAX = 9.0
 OUTRO_SECONDS = 4.0
-REPO_URL = "github.com/mniedermaier/CybICS"
+REPO_URL = "github.com/CybICS-lab/CybICS"
 
 
 def _esc(text):

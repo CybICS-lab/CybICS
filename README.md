@@ -10,8 +10,8 @@
 <div align="center">
 
 [![License](https://img.shields.io/badge/license-MIT%20License-32c955)](/LICENSE)
-[![devContainer](https://github.com/mniedermaier/CybICS/actions/workflows/devContainer.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/devContainer.yml)
-[![pytest](https://github.com/mniedermaier/CybICS/actions/workflows/pytest.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/pytest.yml)
+[![devContainer](https://github.com/CybICS-lab/CybICS/actions/workflows/devContainer.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/devContainer.yml)
+[![pytest](https://github.com/CybICS-lab/CybICS/actions/workflows/pytest.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/pytest.yml)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mniedermaier)
 </div>
 
@@ -159,7 +159,7 @@ Get CybICS running in under 5 minutes using the virtual environment!
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/mniedermaier/CybICS.git --recursive
+   git clone https://github.com/CybICS-lab/CybICS.git --recursive
    cd CybICS
    ```
 
@@ -353,11 +353,11 @@ conventions, including the places that must be changed together, is in
 
 ## Build Status
 
-[![KiBot](https://github.com/mniedermaier/CybICS/actions/workflows/kibotVerify.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/kibotVerify.yml)
-[![C/C++ CI](https://github.com/mniedermaier/CybICS/actions/workflows/buildTest.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/buildTest.yml)
-[![flawFinder C](https://github.com/mniedermaier/CybICS/actions/workflows/flawfinder.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/flawfinder.yml)
-[![TruffleHog](https://github.com/mniedermaier/CybICS/actions/workflows/trufflehog.yaml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/trufflehog.yaml)
-[![CodeQL](https://github.com/mniedermaier/CybICS/actions/workflows/codeql.yml/badge.svg)](https://github.com/mniedermaier/CybICS/actions/workflows/codeql.yml)
+[![KiBot](https://github.com/CybICS-lab/CybICS/actions/workflows/kibotVerify.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/kibotVerify.yml)
+[![C/C++ CI](https://github.com/CybICS-lab/CybICS/actions/workflows/buildTest.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/buildTest.yml)
+[![flawFinder C](https://github.com/CybICS-lab/CybICS/actions/workflows/flawfinder.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/flawfinder.yml)
+[![TruffleHog](https://github.com/CybICS-lab/CybICS/actions/workflows/trufflehog.yaml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/trufflehog.yaml)
+[![CodeQL](https://github.com/CybICS-lab/CybICS/actions/workflows/codeql.yml/badge.svg)](https://github.com/CybICS-lab/CybICS/actions/workflows/codeql.yml)
 
 ## License
 
@@ -387,5 +387,5 @@ CybICS is developed for educational purposes to improve ICS cybersecurity awaren
 <p align="center">
   <a href="doc/README.md">Detailed Setup Guide</a> •
   <a href="training/README.md">Training Modules</a> •
-  <a href="https://github.com/mniedermaier/CybICS/issues">Report Issues</a>
+  <a href="https://github.com/CybICS-lab/CybICS/issues">Report Issues</a>
 </p>

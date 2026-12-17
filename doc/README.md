@@ -245,7 +245,7 @@ The same web interfaces are available as in the virtual environment, but accesse
 
 ## Connecting to CybICS-mgmt (optional)
 
-In a workshop, the organiser can run [CybICS-mgmt](https://github.com/mniedermaier/CybICS-mgmt), a
+In a workshop, the organiser can run [CybICS-mgmt](https://github.com/CybICS-lab/CybICS-mgmt), a
 central server with a shared scoreboard and an overview of every CybICS instance in the room.
 Virtual and physical instances connect to it, join an event as a team, and every challenge solved
 on an instance shows up on the scoreboard. Without it, nothing changes: flags are checked locally
@@ -290,7 +290,7 @@ the Raspberry Pi. The onboard radio stays the training network (`cybics-XXXXXX`)
 up as `ctfwlan0`, whatever order the radios are detected in.
 
 - **The default network `cybics-mgmt`.** The
-  [CybICS-mgmt Raspberry Pi image](https://github.com/mniedermaier/CybICS-mgmt) hosts a Wi-Fi network
+  [CybICS-mgmt Raspberry Pi image](https://github.com/CybICS-lab/CybICS-mgmt) hosts a Wi-Fi network
   `cybics-mgmt` (password `cybics-mgmt`) with the server at `http://10.42.0.1`. A board with an
   adapter joins that network whenever it is in range and then connects to the server on its own,
   with the enrolment code `CYBICS-BOARDS` and the label `cybics-<board ID>`. It does that only on
@@ -351,7 +351,7 @@ If the AI Agent shows as unavailable:
 
 - Explore the [Training Modules](../training/) for hands-on cybersecurity scenarios
 - Review the [Software Documentation](../software/) for detailed component information
-- Join our community and contribute on [GitHub](https://github.com/mniedermaier/CybICS)
+- Join our community and contribute on [GitHub](https://github.com/CybICS-lab/CybICS)
 
 ## License
 

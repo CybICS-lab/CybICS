@@ -21,7 +21,7 @@ The attack flow is the following:
 
 Same process can be applied for HOLDING registers.
 
-Modifications done by [pierls](https://github.com/pierls), based on [cybICS MITM script](https://github.com/mniedermaier/CybICS)
+Modifications done by [pierls](https://github.com/pierls), based on [cybICS MITM script](https://github.com/CybICS-lab/CybICS)
 """
 
 import socket
