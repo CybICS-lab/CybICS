@@ -40,7 +40,7 @@ revision whose front panel wiring differs.
 
 ## CybICS-mgmt Uplink
 
-A board reaches a [CybICS-mgmt](https://github.com/mniedermaier/CybICS-mgmt) server through a
+A board reaches a [CybICS-mgmt](https://github.com/CybICS-lab/CybICS-mgmt) server through a
 USB Wi-Fi adapter. Out of the box the `cybics-ctf-uplink` profile joins `cybics-mgmt`, the network
 the CybICS-mgmt Raspberry Pi image hosts, with autoconnect on; the landing page enrols the board on
 its own only on that network. `ctf_uplink.py` manages the profile, so nmcli access stays in this

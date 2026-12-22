@@ -158,7 +158,7 @@ def main_page():
             break
     first_challenge_solved = first_challenge_id in current_progress['solved_challenges']
     return render_template('index.html', services=SERVICES, access_info=ACCESS_INFO, purdue_levels=PURDUE_LEVELS,
-                           github_url='https://github.com/mniedermaier/CybICS',
+                           github_url='https://github.com/CybICS-lab/CybICS',
                            first_challenge_id=first_challenge_id,
                            first_challenge_solved=first_challenge_solved)
 

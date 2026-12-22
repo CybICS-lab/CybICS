@@ -23,7 +23,7 @@ Follow the installation guide for VS Code:
 ## Clone the repository
 As this repository uses git submodules, use the following to clone it.
 ```sh
-git clone https://github.com/mniedermaier/CybICS.git --recursive
+git clone https://github.com/CybICS-lab/CybICS.git --recursive
 ```
 
 If you have already cloned it without the `--recursive` flag, you can do this to also get the submodules afterwards:
