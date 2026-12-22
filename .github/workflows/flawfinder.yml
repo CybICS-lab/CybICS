@@ -23,6 +23,14 @@ jobs:
   flawfinder:
     name: Flawfinder
     runs-on: ubuntu-latest
+
+    # The organization's default GITHUB_TOKEN is read-only, so the SARIF
+    # upload to the Security tab needs this granted explicitly, as in
+    # codeql.yml.
+    permissions:
+      contents: read
+      security-events: write
+
     steps:
     - name: flawfinder_scan
       uses: david-a-wheeler/flawfinder@2.0.20
